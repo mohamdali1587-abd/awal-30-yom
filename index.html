@@ -65,22 +65,13 @@
     font-size:16px;
     line-height:1.75;
     color:var(--muted);
+    text-wrap:balance;
   }
-  .pills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin:16px 0 0;
-    padding:0;
-    list-style:none;
-  }
-  .pills li{
-    font-size:13px;
-    padding:6px 11px;
-    border:1px solid var(--line);
-    border-radius:999px;
-    color:rgba(255,255,255,.8);
-    background:rgba(255,255,255,.03);
+  .meta{
+    margin:14px 0 0;
+    font-size:13.5px;
+    color:rgba(255,255,255,.46);
+    letter-spacing:.2px;
   }
   .actions{margin-top:24px;display:grid;gap:11px}
   .btn{
@@ -139,11 +130,7 @@
     خطة 4 أسابيع، أكل مصري بأرقامه، وأوراق تطبعها وتعلّقها.
   </p>
 
-  <ul class="pills">
-    <li>خطة 4 أسابيع</li>
-    <li>أكل مصري بأرقامه</li>
-    <li>أوراق تطبعها</li>
-  </ul>
+  <p class="meta">20 صفحة · تقراها في نص ساعة</p>
 
   <div class="actions">
     <a class="btn btn-primary" href="awal-30-yom.pdf" download>
